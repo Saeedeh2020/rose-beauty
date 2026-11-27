@@ -3,61 +3,178 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>رز بیوتی | فروشگاه لوازم آرایشی</title>
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#fff8fa;color:#49343d;font-family:Tahoma,Arial,sans-serif}
-header{background:#fff;padding:20px;text-align:center;border-bottom:1px solid #f2dce5}
-.logo{font-size:30px;color:#c66b8b;font-weight:bold}
-header p{margin:7px 0 0;color:#99717f}
-.hero{margin:18px;padding:28px 15px;text-align:center;background:linear-gradient(135deg,#f9dce7,#fff0f5);border-radius:18px}
-.hero h1{color:#a64d70}
-.hero p{line-height:2}
-h2{text-align:center;color:#a64d70}
-.products{padding:12px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.card{background:white;border:1px solid #f0dce4;border-radius:15px;padding:12px;text-align:center}
-.product-image{height:125px;background:#fff0f5;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:48px}
-.card h3{font-size:14px;line-height:1.8}
-.price{color:#bd5279;font-weight:bold}
-select,input{width:100%;padding:10px;border:1px solid #e5c7d4;border-radius:9px;margin:6px 0;background:white}
-button{border:0;background:#bd6687;color:white;border-radius:10px;padding:11px;width:100%;font-size:14px;margin-top:7px}
-footer{text-align:center;padding:25px;color:#98717f}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fff8fa;
+  color: #49343d;
+  font-family: Tahoma, Arial, sans-serif;
+}
+
+header {
+  background: white;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 1px solid #f2dce5;
+}
+
+.logo {
+  font-size: 30px;
+  color: #c66b8b;
+  font-weight: bold;
+}
+
+header p {
+  color: #99717f;
+  margin-bottom: 0;
+}
+
+.hero {
+  margin: 18px;
+  padding: 28px 15px;
+  text-align: center;
+  background: linear-gradient(135deg, #f9dce7, #fff0f5);
+  border-radius: 18px;
+}
+
+.hero h1 {
+  color: #a64d70;
+}
+
+.hero p {
+  line-height: 2;
+}
+
+h2 {
+  text-align: center;
+  color: #a64d70;
+}
+
+.products {
+  padding: 12px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #f0dce4;
+  border-radius: 15px;
+  padding: 12px;
+  text-align: center;
+}
+
+.product-image {
+  height: 125px;
+  background: #fff0f5;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+}
+
+.card h3 {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.price {
+  color: #bd5279;
+  font-weight: bold;
+}
+
+select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #e5c7d4;
+  border-radius: 9px;
+  margin: 6px 0;
+  background: white;
+}
+
+button {
+  border: 0;
+  background: #bd6687;
+  color: white;
+  border-radius: 10px;
+  padding: 11px;
+  width: 100%;
+  font-size: 14px;
+  margin-top: 7px;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #98717f;
+}
 </style>
 </head>
+
 <body>
+
 <header>
-<div class="logo">🌹 ROSE BEAUTY</div>
-<p>زیبایی تو، درخشش ما</p>
+  <div class="logo">🌹 ROSE BEAUTY</div>
+  <p>زیبایی تو، درخشش ما</p>
 </header>
+
 <section class="hero">
-<h1>به رز بیوتی خوش آمدید</h1>
-<p>انتخابی زیبا برای زیبایی شما<br>فروش انواع لوازم آرایشی و بهداشتی</p>
+  <h1>به رز بیوتی خوش آمدید</h1>
+  <p>
+    انتخابی زیبا برای زیبایی شما<br>
+    فروش انواع لوازم آرایشی و بهداشتی
+  </p>
 </section>
+
 <h2>محصولات فروشگاه</h2>
+
 <section class="products">
-<div class="card">
-<div class="product-image">💄</div>
-<h3>کرم پودر مات گابرینی ۲۴ ساعته Derma</h3>
-<p>حجم ۴۰ میلی‌لیتر</p>
-<p class="price">۶۵۰٬۰۰۰ تومان</p>
-<select id="shade">
-<option value="102">رنگ ۱۰۲</option>
-<option value="103">رنگ ۱۰۳</option>
-<option value="104">رنگ ۱۰۴</option>
-</select>
-<button onclick="order()">ثبت سفارش</button>
-</div>
+
+  <div class="card">
+    <div class="product-image">💄</div>
+
+    <h3>کرم پودر مات گابرینی ۲۴ ساعته Derma</h3>
+
+    <p>حجم ۴۰ میلی‌لیتر</p>
+
+    <p class="price">۶۵۰٬۰۰۰ تومان</p>
+
+    <select id="shade">
+      <option value="102">رنگ ۱۰۲</option>
+      <option value="103">رنگ ۱۰۳</option>
+      <option value="104">رنگ ۱۰۴</option>
+    </select>
+
+    <button onclick="order()">ثبت سفارش</button>
+  </div>
+
 </section>
-<footer>🌹 رز بیوتی | همراه زیبایی شما</footer>
+
+<footer>
+  🌹 رز بیوتی | همراه زیبایی شما
+</footer>
+
 <script>
-function order(){
-const shade=document.getElementById('shade').value;
-const message='سلام، کرم پودر گابرینی رنگ '+shade+' را از رز بیوتی می‌خواهم.';
-alert(message);
+function order() {
+  const shade = document.getElementById("shade").value;
+
+  alert(
+    "کرم پودر گابرینی رنگ " +
+    shade +
+    " انتخاب شد. برای سفارش با فروشگاه تماس بگیرید."
+  );
 }
 </script>
+
 </body>
 </html>
-
-
